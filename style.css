@@ -1,0 +1,127 @@
+
+html, body {
+    height: 100%;
+    width: 100%;
+	background-color: rgb(177, 187, 219);
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	/* text-align: center; */
+	overflow: scroll;
+	padding: 0 50px 0 50px;
+	margin: 0 50px 0 50px;
+}
+
+/* navigation bar */
+
+nav ul{
+    list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background-color: hsl(236, 43%, 31%);
+	display: table;
+	width: 100%;
+	color: floralwhite;
+	text-align: right;
+    
+}
+nav ul li {
+    display: inline-flex;
+	padding : 10px;
+	
+}
+
+/* Images */
+.thumbnail{
+	width: 500px;
+	height: 300px;
+	object-fit: cover;
+	border-radius: 15px;
+	border: 3px solid white;
+}
+
+.image-section {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.image-container {
+	width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.left-img {
+	display: block;
+    justify-content: flex-start;
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid white;
+}
+
+.center-img {
+	display: block;
+    justify-content: center;
+    margin: auto;
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid white;
+}
+
+.right-img {
+	display: block;
+    justify-content: flex-end;
+	margin-left: auto;
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid white;
+}
+
+/* text */
+
+h4 {
+	color: purple;
+	padding-bottom: 20px;
+}
+
+.headline {
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	
+}
+
+.title {
+	font-family: 'Abril Fatface', cursive;
+	font-size: 40px;
+	color: hsl(236, 43%, 31%);
+}
+
+.passage {
+	padding: 0px 20px;
+}
+
+/* footer */
+footer {
+	position: static;
+	width: 100%;
+	bottom: 0;
+	background-color: hsl(236, 43%, 31%);
+    text-align: center;
+}
+
+footer p{
+	color: bisque;
+}
